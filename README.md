@@ -1,22 +1,27 @@
-# Zyro
+<p align="center">
+  <img src="assets/icon-192.png" width="88" height="88" alt="Zyro logosu">
+</p>
 
-© 2026 Wupard. All Rights Reserved.
+<h1 align="center">Zyro</h1>
 
-This project and its source code are proprietary and confidential.
+Zyro, antrenmanlarını, beslenmeni ve postür rutinini tek yerden takip edebileceğin bir fitness uygulamasıdır. Kaldırış geçmişinden ne kadar güçlendiğini görebilir, öğünlerini kaydedebilir ve günlük hedeflerini takip edebilirsin.
 
-You are NOT allowed to:
-- Copy
-- Modify
-- Redistribute
-- Sell
-- Reupload
-- Use commercially
-- Use privately
-- Create derivative works
+**[Zyro’yu aç](https://wupard.xyz/zyro/)**
 
-without explicit written permission from the owner.
+## Zyro ile neler yapabilirsin?
 
-Any unauthorized use, reproduction, distribution, or modification
-of this software may result in legal action.
+| Özellik | Nasıl kullanılır? |
+| --- | --- |
+| **Antrenman takibi** | Antrenman programını takip et ve hareketlerini ağırlık, set ve tekrar bilgileriyle kaydet. |
+| **Beslenme ve makrolar** | Öğünlerini kaydet. Yemek fotoğrafından tahmini kalori ve makro değerleri alıp günlük takibine ekle. |
+| **Postür programı** | Duruş egzersizlerini takip et ve tamamladığın hareketleri işaretle. |
+| **İlerleme ve kişisel rekorlar** | Vücut ağırlığını, kaldırış geçmişini, güç gelişimini ve kişisel rekorlarını tek ekranda gör. |
+| **Günlük araçlar** | Notlarını kaydet, fitness hesaplayıcılarını kullan ve başarımlarını takip et. |
 
-Owner: Wupard
+## Telefonuna ekle
+
+Zyro’yu telefonunun tarayıcısında aç. Tarayıcı menüsünden **Ana ekrana ekle** veya **Uygulamayı yükle** seçeneğini kullan.
+
+## Telif hakkı
+
+© 2026 Wupard. Tüm hakları saklıdır. Kaynak kodun kullanım koşulları [LICENSE](LICENSE) dosyasında yer alır.
